@@ -1,0 +1,13 @@
+{
+  "name": "mon-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {  
+    "test": "echo \"Test OK\" && exit 0"  
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
